@@ -34,7 +34,7 @@ serde.workspace = true
 serde_json.workspace = true
 redb.workspace = true
 
-tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri = { version = "2", features = ["tray-icon", "image-png", "macos-private-api"] }
 tauri-plugin-positioner = { version = "2", features = ["tray-icon"] }
 tauri-plugin-notification = "2.3.3"
 # Opt-in panel hotkey. Registered from Rust only; the panel gets no shortcut permission.
